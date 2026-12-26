@@ -1,6 +1,6 @@
 # The Art of Recommendation
 
-[**Download the interactive study guide**](./index.html)
+[**Open the interactive study guide**](https://rufinomartin.github.io/the-art-of-recommendation/)
 
 Ana saved two photo walks and bought a gardening book. She wants a creative afternoon with beginners. You have six activities and room to show her three. Which would you choose?
 
@@ -8,11 +8,11 @@ Follow one purchase through a recommendation system. Change what the purchase me
 
 ## Where to start
 
-- **Play Ana’s story.** Pick three activities before you see what the system missed.
-- **Inspect the decision trail.** Follow the evidence, scores and tie-breaks that decide who gets the last slot.
-- **Compare ten methods.** See what changes when the system rewards popularity, matches interests or makes room for variety.
-- **Explore the data model.** Zoom in on a table and follow the relationships from a purchase to a recommendation.
-- **Explore the psychology.** Try changing how a choice is presented, and consider what a click can actually tell you.
+- [Play Ana’s story](https://rufinomartin.github.io/the-art-of-recommendation/#story) — pick three activities before you see what the system missed.
+- [Inspect the decision trail](https://rufinomartin.github.io/the-art-of-recommendation/#trace) — follow the evidence, scores and tie-breaks that decide who gets the last slot.
+- [Compare ten methods](https://rufinomartin.github.io/the-art-of-recommendation/#methods) — see what changes when the system rewards popularity, matches interests or makes room for variety.
+- [Explore the data model](https://rufinomartin.github.io/the-art-of-recommendation/#model) — zoom in on a table and follow the relationships from a purchase to a recommendation.
+- [Explore the psychology](https://rufinomartin.github.io/the-art-of-recommendation/#mind) — try changing how a choice is presented, and consider what a click can actually tell you.
 
 The guide also explores where language models can help, how recommendation systems evolved and which claims still need testing.
 
